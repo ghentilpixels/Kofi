@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day Questionnaire</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(180deg, #FFB6C6 0%, #FFC9D6 100%);
+            min-height: 100vh;
+            padding: 0;
+        }
+
+        .header {
+            background: linear-gradient(90deg, #4A90E2 0%, #5BA3F5 100%);
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .header-left {
+            color: white;
+            font-size: 14px;
+        }
+
+        .header-right {
+            display: flex;
+            gap: 10px;
+            color: white;
+            font-size: 14px;
+        }
+
+        .container {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .title {
+            text-align: center;
+            color: white;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: white;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .countdown {
+            text-align: center;
+            color: white;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 30px 0 20px 0;
+        }
+
+        .subsection-title {
+            text-align: center;
+            color: white;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        .input-group input,
+        .input-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            background: white;
+            font-size: 14px;
+            color: #666;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .input-group textarea {
+            min-height: 50px;
+            resize: vertical;
+            font-family: Arial, sans-serif;
+        }
+
+        .input-group input::placeholder,
+        .input-group textarea::placeholder {
+            color: #999;
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            font-size: 18px;
+            margin: 40px 0 20px 0;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            margin-top: 30px;
+            background: linear-gradient(90deg, #E74C3C 0%, #F74C28 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .submit-btn:active {
+            transform: translateY(0px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Hi Cristal 💕</h1>
+        <p class="subtitle">Edinam ❤️ Cristal</p>
+        <p class="countdown" id="countdown">📆 Countdown to Valentine's Day</p>
+
+        <form id="questionnaireForm">
+            <h2 class="section-title">Valentine's Day Questionnaire 💕</h2>
+            
+            <h3 class="subsection-title">About You and Me 🥰</h3>
+            
+            <div class="input-group">
+                <input type="text" placeholder="What is your favorite thing about me?" name="favoriteThing">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="What is your favorite memory of us?" name="favoriteMemory">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="What do you love to do with me?" name="loveTooDo">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="One thing you appreciate about us?" name="appreciate">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="A moment I made you feel loved?" name="lovedMoment">
+            </div>
+
+            <h2 class="section-title">Valentine's Day Plans 💖</h2>
+            
+            <div class="input-group">
+                <input type="text" placeholder="Your idea Valentine's day date?" name="idealDate">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="Favorite type of food?" name="favoriteFood">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="Favorite color?" name="favoriteColor">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="Do you like surprises?" name="surprises">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="Favorite flower?" name="favoriteFlower">
+            </div>
+
+            <h2 class="section-title">The Fun Quiz 🐰</h2>
+            
+            <div class="input-group">
+                <input type="text" placeholder="If we switched lives for a day?" name="switchedLives">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="Favorite holiday tradition?" name="holidayTradition">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="Somewhere you're excited to do with me?" name="excitedPlace">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="Our theme song?" name="themeSong">
+            </div>
+            
+            <div class="input-group">
+                <input type="text" placeholder="Favorite love song?" name="loveSong">
+            </div>
+
+            <div class="section-title">💘 Final Question 💘</div>
+
+            <p style="text-align:center; color:white; font-size:20px; margin-bottom:15px;">
+                Cristal, will you be my Valentine? 💖
+            </p>
+
+            <div style="display:flex; gap:15px;">
+                <button type="button" class="submit-btn" onclick="sayYes()">YES 💕</button>
+                <button type="button" class="submit-btn" id="noBtn" onclick="moveNo()">NO 😅</button>
+            </div>
+
+        </form>
+        
+        <p class="footer" id="footer"></p>
+    </div>
+
+    <script>
+        // Countdown to Valentine's Day
+        function updateCountdown() {
+            const today = new Date();
+            const currentYear = today.getFullYear();
+            const valentinesDay = new Date(currentYear, 1, 14); // February 14
+            
+            // If Valentine's Day has passed this year, count to next year
+            if (today > valentinesDay) {
+                valentinesDay.setFullYear(currentYear + 1);
+            }
+            
+            const difference = valentinesDay - today;
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+            const minutes = Math.floor((difference / 1000 / 60) % 60);
+            const seconds = Math.floor((difference / 1000) % 60);
+            
+            const countdownElement = document.getElementById('countdown');
+            countdownElement.textContent = `📆 ${days}d ${hours}h ${minutes}m ${seconds}s until Valentine's Day`;
+        }
+        
+        // Update countdown every second
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+        
+        // Form submission handler
+        document.getElementById('questionnaireForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Collect form data
+            const formData = new FormData(this);
+            const responses = {};
+            
+            for (let [key, value] of formData.entries()) {
+                responses[key] = value;
+            }
+            
+            // Save to localStorage
+            localStorage.setItem('valentinesResponses', JSON.stringify(responses));
+            
+            // Show confirmation message
+            const footerElement = document.getElementById('footer');
+            footerElement.textContent = '✨ Thank you! Your responses have been saved. ❤️';
+            footerElement.style.animation = 'fadeIn 0.5s ease-in';
+            
+            // Reset form
+            this.reset();
+            
+            // Clear message after 3 seconds
+            setTimeout(() => {
+                footerElement.textContent = '';
+            }, 3000);
+        });
+        
+            // Load saved responses if they exist
+            window.addEventListener('load', function() {
+                const savedResponses = localStorage.getItem('valentinesResponses');
+                if (savedResponses) {
+                    const responses = JSON.parse(savedResponses);
+                    for (let [key, value] of Object.entries(responses)) {
+                        const field = document.querySelector(`input[name="${key}"]`);
+                        if (field) {
+                            field.value = value;
+                        }
+                    }
+                }
+            });
+
+        function sayYes() {
+            const footerElement = document.getElementById('footer');
+            footerElement.textContent = '💍 Yay!!! You just made me the happiest person ❤️';
+            footerElement.style.fontSize = '20px';
+        }
+
+        function moveNo() {
+            const noBtn = document.getElementById('noBtn');
+            const x = Math.random() * 200 - 100;
+            const y = Math.random() * 200 - 100;
+            noBtn.style.transform = `translate(${x}px, ${y}px)`;
+        }
+
+
+    </script>
+</html>
